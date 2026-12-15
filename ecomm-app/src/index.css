@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-brand-text: #6b6375;
+  --color-brand-bg: #fff;
+}
+
+@import "tailwindcss";
+
+@theme {
+  @keyframes logo-rotate {
+    0% { transform: rotateY(0deg); }
+    100% { transform: rotateY(-360deg); }
+  }
+  --animate-rotate-carousel: logo-rotate 20s linear infinite;
+}
+
+html, body {
+  overflow-x: clip;
+}

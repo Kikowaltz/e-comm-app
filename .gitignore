@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables (protects BOTH frontend and server .env)
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# Logs & OS files
+logs
+*.log
+.DS_Store
