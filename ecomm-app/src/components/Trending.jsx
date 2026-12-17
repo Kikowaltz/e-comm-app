@@ -3,6 +3,7 @@ import api from "../api/axios.js";
 import { Link } from "react-router-dom";
 import { HiOutlineArrowUpRight } from "react-icons/hi2";
 import { HiOutlineArrowLongRight } from "react-icons/hi2";
+import { getImageUrl } from "../utils/getImageUrl.js";
 
 export default function Trending () {
     const [allProducts, setAllProducts] = useState([]); 
@@ -48,7 +49,7 @@ export default function Trending () {
                                         className="w-full h-64  flex items-center justify-center overflow-hidden rounded-lg cursor-pointer mb-2"
                                     >
                                         <img
-                                            src={product.imageUrl || "/placeholder-shoe.png"}
+                                            src={getImageUrl(product.imageUrl || "/placeholder-shoe.png")}
                                             alt={product.name}
                                             className="w-full h-full object-contain mx-auto group-hover/img:scale-105 transition-transform" />
                                     </div>
