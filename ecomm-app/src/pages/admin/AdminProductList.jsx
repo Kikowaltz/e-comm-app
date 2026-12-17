@@ -4,6 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { FaPlus } from "react-icons/fa6";
 import { IoClose } from "react-icons/io5";
 import { useSearchParams } from "react-router-dom";
+import { getImageUrl } from "../../utils/getImageUrl";
 
 // Static configurations mapping array right above your component definition
 const CATEGORY_MAP = {
@@ -384,12 +385,12 @@ const AdminProductList = () => {
                                 <div className="w-full aspect-square relative rounded-xl overflow-hidden bg-gray-100">
                                     {product.imageUrl ? (
                                         <div 
-                                            onClick={() => triggerZoomModal(product.imageUrl || "/placeholder-shoe.png")}
+                                            onClick={() => triggerZoomModal(product.imageUrl ? getImageUrl(product.imageUrl) : "/placeholder-shoe.png")}
                                             className="w-full h-full bg-gray-100 flex items-center justify-center overflow-hidden cursor-zoom-in"
                                             title="Click image to zoom full screen"
                                         >
-                                            <img 
-                                                src={product.imageUrl || "/placeholder-shoe.png"} 
+                                            <img y
+                                                src={getImageUrl(product.imageUrl || "/placeholder-shoe.png")} 
                                                 alt={product.name} 
                                                 className="w-full h-full object-contain transition-transform hover:scale-105"
                                             />

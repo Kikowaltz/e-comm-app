@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import api from "../api/axios";
+import { getImageUrl } from "../utils/getImageUrl";
 
 const Order = () => {
     const [order, setOrder] = useState([]);
@@ -75,7 +76,7 @@ const Order = () => {
                                         <div className="w-16 h-16 shrink-0 rounded-lg bg-slate-50 flex items-center justify-center overflow-hidden">
                                             {item.product?.imageUrl ? (
                                                 <img
-                                                    src={item.product.imageUrl}
+                                                    src={getImageUrl(item.product.imageUrl)}
                                                     alt={item.name}
                                                     className="max-h-full max-w-full object-contain mix-blend-multiply"
                                                     onError={(e) => { e.target.onerror = null; e.target.style.display = 'none'; }}

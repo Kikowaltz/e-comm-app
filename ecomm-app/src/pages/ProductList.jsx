@@ -4,6 +4,7 @@ import { useNavigate, useSearchParams } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
 import { Link } from "react-router-dom";
 import { BiSolidCart } from "react-icons/bi";
+import { getImageUrl } from "../utils/getImageUrl.js";
 
 const ProductList = () => {
     const [allProducts, setAllProducts] = useState([]); // Holds the complete backend list safely
@@ -179,7 +180,7 @@ const ProductList = () => {
                                                 className="w-full h-64 bg-gray-100 flex items-center justify-center overflow-hidden rounded-lg cursor-pointer mb-2"
                                             >
                                                 <img 
-                                                    src={product.imageUrl || "/placeholder-shoe.png"} 
+                                                    src={getImageUrl(product.imageUrl || "/placeholder-shoe.png")} 
                                                     alt={product.name} 
                                                     className="w-full h-full object-cover mx-auto group-hover/img:scale-105 transition-transform"
                                                 />

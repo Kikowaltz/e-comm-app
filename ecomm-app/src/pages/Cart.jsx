@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import api from "../api/axios.js";
 import { useAuth } from "../context/AuthContext.jsx";
 import { useNavigate } from "react-router-dom";
+import { getImageUrl } from "../utils/getImageUrl.js";
 
 
 const Cart = () => {
@@ -102,7 +103,7 @@ const Cart = () => {
                                 <div className="flex gap-4">
                                     <div className="w-24 h-24 bg-slate-50 rounded-lg flex items-center justify-center p-2 border border-slate-100 flex-shrink-0">
                                         <img 
-                                            src={item.product.imageUrl || "/placeholder.jpg"} 
+                                            src={getImageUrl(item.product.imageUrl || "/placeholder.jpg")} 
                                             alt={item.product.name} 
                                             className="max-h-full max-w-full object-contain mix-blend-multiply"
                                         />

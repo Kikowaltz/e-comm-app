@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams, useNavigate, Link } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
 import api from '../api/axios.js';
+import { getImageUrl } from "../utils/getImageUrl.js";
 
 const Product = () => {
     const [product, setProduct] = useState(null);
@@ -97,7 +98,7 @@ const Product = () => {
                         {product?.imageUrl ? (
                             <div className="w-full max-w-sm aspect-square flex items-center justify-center bg-transparent"> 
                                 <img 
-                                    src={product.imageUrl} 
+                                    src={getImageUrl(product.imageUrl)} 
                                     alt={product?.name || "Product Image"} 
                                     // aspect-square + object-contain forces uniform proportions without stretching
                                     className="w-full h-full object-contain mix-blend-multiply drop-shadow-md transform hover:scale-105 transition-transform duration-300"

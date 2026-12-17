@@ -158,7 +158,7 @@ const EditProduct = () => {
                             {activePreviewSrc ? (
                                 <>
                                     <img 
-                                        src={activePreviewSrc} 
+                                        src={getImageUrl(activePreviewSrc)} 
                                         alt="Product preview" 
                                         className="w-full h-full object-contain"
                                     />
