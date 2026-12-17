@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import api from "../../api/axios.js";
 import { useAuth } from '../../context/AuthContext.jsx';
 import { useNavigate, useParams } from "react-router-dom";
+import { getImageUrl } from "../../utils/getImageUrl.js";
 
 const CATEGORY_MAP = {
     "Apparel & Fashion": ["Men's Apparel", "Women's Apparel", "Shoes & Footwear", "Bags & Luggage"],
