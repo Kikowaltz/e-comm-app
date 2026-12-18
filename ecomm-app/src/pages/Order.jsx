@@ -40,7 +40,8 @@ const Order = () => {
 
     if (loading) return <div className="text-center py-10 font-medium text-slate-500">Loading Orders...</div>;
     if (error) return <div className="text-center py-10 font-semibold text-red-500">{error}</div>;
-    if (order.length === 0) return <div className="text-center py-10 font-medium text-slate-500">No orders found.</div>;
+    if (order.length === 0) return <div className="text-center py-10 font-medium text-slate-500">No orders found. <Link 
+        to='/' className="underline hover:text-gray-800">Back to Home</Link></div>;
 
     return (
         <div className="max-w-5xl mx-auto px-4 py-10 sm:px-6 lg:px-8">

@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import api from "../api/axios.js";
 import { useAuth } from "../context/AuthContext.jsx";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import { getImageUrl } from "../utils/getImageUrl.js";
 
 
@@ -83,7 +83,8 @@ const Cart = () => {
 
     if (loading) return <div className="text-center py-10 font-medium text-slate-500">Loading Cart...</div>;
     if (error) return <div className="text-center py-10 font-semibold text-red-500">{error}</div>;
-    if (!cart || cart.items.length === 0) return <div className="text-center py-10 font-medium text-slate-500">Your cart is empty.</div>;
+    if (!cart || cart.items.length === 0) return <div className="text-center py-10 font-medium text-slate-500">Your cart is empty. <Link 
+        to='/' className="underline hover:text-gray-800">Back to Home</Link></div>;
 
     const total = cart.items.reduce((sum, item) => sum + item.product.price * item.quantity, 0);
 
