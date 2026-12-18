@@ -31,7 +31,7 @@ export default function CategoryGrid() {
 
 
   return (
-    <div className="relative grid grid-cols-3 gap-3 p-1 md:py-6">
+    <div className="relative grid grid-cols-1 gap-3 p-1 md:py-6 lg">
       {Category.map((category) => (
         <div key={category.id} className=''>
           <Link to={category.link}>
