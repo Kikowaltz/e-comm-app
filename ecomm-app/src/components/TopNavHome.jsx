@@ -48,7 +48,7 @@ export default function TopNavHome() {
         </div>
 
         {/* Links block */}
-        <nav className="flex items-center justify-between space-x-1 sm:space-x-3 text-[9px] sm:text-[11px] font-medium text-black">
+        <nav className="flex items-center justify-between space-x-1 sm:space-x-3 text-[8px] sm:text-[11px] font-semibold text-black">
           {(isContactPage || isAboutPage) && (
            <><Link to="/" className="hover:text-gray-600">Home</Link><span className="text-gray-400">|</span></>
               )}
