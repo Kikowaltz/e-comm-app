@@ -38,7 +38,7 @@ const Order = () => {
         }
     };
 
-    if (loading) return <div className="text-center py-10 font-medium text-slate-500">Loading orders...</div>;
+    if (loading) return <div className="text-center py-10 font-medium text-slate-500">Loading Orders...</div>;
     if (error) return <div className="text-center py-10 font-semibold text-red-500">{error}</div>;
     if (order.length === 0) return <div className="text-center py-10 font-medium text-slate-500">No orders found.</div>;
 

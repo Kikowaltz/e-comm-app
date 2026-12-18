@@ -174,7 +174,8 @@ const AdminProductList = () => {
                     <>
                         <div>
                             <button
-                                className='flex items-center justify-center bg-cyan-700 text-gray-100 px-4 py-2 rounded-sm font-semibold cursor-pointer shadow-md hover:bg-cyan-600 transition-all duration-200 w-full sm:w-auto'
+                                className='flex items-center justify-center bg-cyan-700 text-gray-100 text-xs sm:text-base
+                                px-4 py-1 sm:py-2 rounded-sm font-semibold cursor-pointer shadow-md hover:bg-cyan-600 transition-all duration-200 w-full sm:w-auto'
                                 onClick={() => setShowForm(true)}
                             >
                                 <FaPlus className="pr-2" size='1.3rem' />Add Product

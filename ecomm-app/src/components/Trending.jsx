@@ -35,7 +35,7 @@ export default function Trending () {
     return (
         <div className="relative py-4 flex flex-col gap-4 p-4 ">
             <h1 className="font-semibold text-lg">New & Featured</h1>
-            <div className=" grid grid-cols-4 gap-4 items-center">
+            <div className=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 items-center">
                 {allProducts.slice(0, 4).map((product) => (
                 <div key={product._id} className="relative group border border-gray-300 bg-white rounded-xl p-4 flex flex-col justify-between hover:shadow-lg transition duration-200">
                     {product.imageUrl ? (

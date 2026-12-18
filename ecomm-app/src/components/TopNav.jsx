@@ -11,7 +11,7 @@ export default function TopNav() {
             </div>
 
             {/* Updated links to use React Router Link instead of <a> tags */}
-            <nav className="flex items-center space-x-3 text-[12px] font-medium text-black">
+            <nav className="flex items-center space-x-3 text-[9px] sm:text-[12px] font-medium text-black">
                 <Link to="/" className="hover:text-gray-600">Go To Store</Link>
                     <span className="text-gray-400">|</span>
                 <Link to="/about" className="hover:text-gray-600">About Us</Link>

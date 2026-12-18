@@ -105,13 +105,13 @@ const Navbar = ({ expand, setExpand }) => {
                 {/* User Operations Control Interface */}
                 <div className="flex items-center gap-4 shrink-0">
                     {/* Responsive Mobile Avatar Drawer Trigger Toggle */}
-                    {(user || isAdmin) && (
+                   
                         <div className="block sm:hidden">
                             <button onClick={() => setExpand(!expand)} className="cursor-pointer focus:outline-none">
                                 <BiUser size="2rem" className="text-cyan-700 hover:bg-gray-100 p-1 rounded-full transition-colors duration-200"/>
                             </button>
                         </div>
-                    )}
+                
 
                     {user && !isAdmin ? (
                         /* Authenticated Standard Customer Navigation links */

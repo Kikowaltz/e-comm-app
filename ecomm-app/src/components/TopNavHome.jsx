@@ -19,7 +19,7 @@ export default function TopNavHome() {
   return (
     <>
       {/* Your top bar navigation wrapper */}
-      <div className="w-full bg-gray-100 px-12 py-1 flex items-center justify-between select-none sticky top-0 z-10">
+      <div className="w-full bg-gray-100 px-10 sm:px-12 py-1 flex items-center justify-between select-none sticky top-0 z-10">
         
         {/* 3D Carousel Container */}
         <div className="flex items-center justify-center h-8 w-48 [perspective:400px] overflow-hidden mr-4">
@@ -48,7 +48,7 @@ export default function TopNavHome() {
         </div>
 
         {/* Links block */}
-        <nav className="flex items-center space-x-3 text-[12px] font-medium text-black">
+        <nav className="flex items-center justify-between space-x-1 sm:space-x-3 text-[9px] sm:text-[11px] font-medium text-black">
           {(isContactPage || isAboutPage) && (
            <><Link to="/" className="hover:text-gray-600">Home</Link><span className="text-gray-400">|</span></>
               )}

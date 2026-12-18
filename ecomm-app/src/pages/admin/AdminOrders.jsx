@@ -141,12 +141,12 @@ const AdminOrders = () => {
     return (
         <div className="relative max-w-6xl mx-auto p-6 bg-white min-h-screen">
             {/* Header Controls Interface */}
-            <div className="flex items-center justify-between border-b pb-4 mb-6">
-                <h1 className="text-2xl font-bold text-gray-800 capitalize">
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between border-b pb-4 mb-6">
+                <h1 className="text-sm sm:text-lg font-bold text-gray-800 capitalize pl-1">
                     {statusFilter ? `${statusFilter} orders` : 'All Orders'} ({filteredOrders.length})
                 </h1>
-                <div className="flex items-center gap-2">
-                    <div className="text-sm font-semibold">
+                <div className="flex lg:items-center flex-col lg:flex-row gap-2 pt-2">
+                    <div className="*:my-1 text-xs sm:text-base font-semibold">
                         <input type="text" 
                             name="search"
                             placeholder="Search Order"
@@ -173,7 +173,8 @@ const AdminOrders = () => {
                     <select 
                         value={statusFilter}
                         onChange={handleFilterChange}
-                        className="border border-gray-300 bg-gray-50 text-gray-700 text-sm font-semibold rounded-lg px-3 py-2 focus:outline-cyan-600 cursor-pointer shadow-sm"
+                        className="border border-gray-300 bg-gray-50 text-gray-700 text-xs sm:text-sm font-semibold 
+                        rounded-lg px-3 py-2 focus:outline-cyan-600 cursor-pointer shadow-sm"
                     >
                         <option value="">All Orders</option>
                         <option value="pending">Pending</option>

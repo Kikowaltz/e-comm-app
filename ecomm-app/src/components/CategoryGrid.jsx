@@ -31,7 +31,7 @@ export default function CategoryGrid() {
 
 
   return (
-    <div className="relative grid grid-cols-1 gap-3 p-1 md:py-6 lg">
+    <div className="relative grid grid-cols-1 gap-3 p-1 md:py-6 lg:grid-cols-3">
       {Category.map((category) => (
         <div key={category.id} className=''>
           <Link to={category.link}>
@@ -43,7 +43,7 @@ export default function CategoryGrid() {
                     alt="" 
                 />
                 <div className="absolute inset-0 flex items-center justify-center pointer-events-none px-4">
-                    <span className="text-white font-bold text-xs md:text-lg lg:text-xl 
+                    <span className="text-white font-bold text-xl 
                         drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] transition-all duration-300 
                         group-hover:scale-110 text-center whitespace-normal p-2">
                         {category.text}
