@@ -429,9 +429,11 @@ const AdminProductList = () => {
                                     <p className="font-bold text-xs text-green-700 mt-0.5">
                                         Category: {product.category} ({product.section})
                                     </p>
-                                    <p className="font-bold text-xs text-green-700 mt-1">
-                                        Category By Sports: {product.categoryBySports}
-                                    </p>
+                                    {product.categoryBySports && (
+                                        <p className="font-bold text-xs text-green-700 mt-1">
+                                            Category By Sports: {product.categoryBySports}
+                                        </p>
+                                    )}
                                     <p style={{ fontSize: '0.85rem', color: '#2eca81', fontWeight: 'bold' }} className="mt-1">
                                         Collection: {product.collectionType || "None"}
                                     </p>

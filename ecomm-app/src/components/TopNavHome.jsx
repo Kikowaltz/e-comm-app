@@ -19,7 +19,7 @@ export default function TopNavHome() {
   return (
     <>
       {/* Your top bar navigation wrapper */}
-      <div className="w-full bg-gray-100 px-10 sm:px-12 py-1 flex items-center justify-between select-none sticky top-0 z-10">
+      <div className="w-full bg-gray-100 px-8 sm:px-12 py-1 flex items-center justify-between select-none sticky top-0 z-10">
         
         {/* 3D Carousel Container */}
         <div className="flex items-center justify-center h-8 w-48 [perspective:400px] overflow-hidden mr-4">
