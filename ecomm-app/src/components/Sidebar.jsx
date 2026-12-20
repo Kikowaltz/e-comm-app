@@ -19,10 +19,13 @@ export default function Sidebar({ children, expand, setExpand }) {
             <nav className={`fixed top-0 right-0 h-screen w-60 bg-gray-200 shadow-2xl p-4 transition-transform duration-200 flex flex-col pointer-events-auto ${
                 expand ? "translate-x-0" : "translate-x-full" 
             }`}>
-                <div className="pb-4 flex justify-end items-center border-b border-gray-300/50">
+                <div className="pb-4 flex justify-between items-center border-b border-gray-300/50">
+                    <h1 className="text-cyan-700 font-semibold sm:hidden">
+                        Hi! {user?.name?.trim().split(' ')[0]}
+                    </h1>
                     <button onClick={() => setExpand(false)} className="cursor-pointer focus:outline-none">
                         <IoClose
-                            size="2rem"
+                            size="1.5rem"
                             className="text-cyan-700 hover:text-cyan-500 transition-colors duration-200"
                         />
                     </button>

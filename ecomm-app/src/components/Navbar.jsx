@@ -134,9 +134,11 @@ const Navbar = ({ expand, setExpand }) => {
                             </div>
                             
                             {/* Profile Trigger Button */}
-                            <li className="pl-1">
-                              <button onClick={() => setExpand(!expand)} className="cursor-pointer focus:outline-none block">
-                                <BiUser size="2.4rem" className="text-cyan-700 hover:bg-gray-100 p-1.5 rounded-full transition duration-200" />
+                            <li className="">
+                              <button onClick={() => setExpand(!expand)} className="cursor-pointer flex flex-col justify-center items-center
+                              focus:outline-none  p-2">
+                                <BiUser size="1.8rem" className="text-cyan-700 hover:scale-105 transition-transform duration-200 " />
+                                <h1 className="capitalize text-xs md:text-sm hover:underline underline-offset-4">Hi! {user?.name?.trim().split(' ')[0]}</h1>
                               </button>
                             </li>
                           </ul>
