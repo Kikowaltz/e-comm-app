@@ -20,7 +20,7 @@ export default function Sidebar({ children, expand, setExpand }) {
                 expand ? "translate-x-0" : "translate-x-full" 
             }`}>
                 <div className="pb-4 flex justify-between items-center border-b border-gray-300/50">
-                    <h1 className="text-cyan-700 font-semibold sm:hidden">
+                    <h1 className="capitalize text-cyan-700 font-semibold sm:hidden">
                         Hi! {user?.name?.trim().split(' ')[0]}
                     </h1>
                     <button onClick={() => setExpand(false)} className="cursor-pointer focus:outline-none">
